@@ -1,10 +1,10 @@
 {
-  "generated": "Thu Dec  3 12:54:11 UTC 2026",
-  "totalRecords": 1300,
-  "recentRecords": 13,
-  "failedRecords": 13,
+  "generated": "Fri Dec  4 08:15:24 UTC 2026",
+  "totalRecords": 1274,
+  "recentRecords": 26,
+  "failedRecords": 26,
   "timeRange": "24 hours",
-  "workflowRun": "14894",
+  "workflowRun": "14895",
   "repository": "rohanojha-wm/crawler2",
   "version": "1.0.0",
   "endpoints": {
